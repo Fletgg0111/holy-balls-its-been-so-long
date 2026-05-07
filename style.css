@@ -1,0 +1,347 @@
+.id1001 {
+    width: 300px;
+    height: 400px;
+    border: 3px solid black;
+    background-color: rgb(174, 176, 176);
+    font-size: 16px;
+    display: none;
+    position: absolute;
+    top: 50px
+}
+
+.id1002 {
+    width: 300px;
+    height: 400px;
+    border: 3px solid black;
+    background-color: rgb(174, 176, 176);
+    font-size: 16px;
+    display: none;
+    position: absolute;
+    top: 50px
+}
+
+
+
+header {
+    display: flex;
+    gap: 191px;
+    justify-content: center;
+    height: 67px;
+    align-items: center;
+    background-color: aqua;
+    position: relative;
+    z-index: 999;
+}
+
+nav {
+    display: flex;
+    gap: 41px;
+    color: white;
+
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-family: Proxima Nova;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+#bread {
+    background: none;
+    border: none;
+    font-family: Proxima Nova;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+
+}
+
+#bread2 {
+    background: #FFBC51;
+    border: none;
+    border-radius: 96px;
+    font-family: Proxima Nova;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+    width: 130px;
+    height: 43px;
+    margin-left: 38px;
+
+}
+
+.epstein {
+    position: absolute;
+    top: 0;
+    left: 0px;
+    z-index: -30;
+    width: 1530px;
+}
+
+.hhhh1 {
+    height: 677px;
+    z-index: 999;
+    position: relative;
+    display: flex;
+    gap: 200px;
+    justify-content: center;
+    align-items: center;
+}
+
+.hhhh1 h1 {
+    font-family: Proxima Nova;
+    font-weight: 800;
+    font-size: 54.76px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+    width: 400px;
+
+}
+
+.bigbob1 {
+    position: absolute;
+    top: 10px;
+    left: 500px;
+}
+
+.bigbob2 {
+    position: absolute;
+    top: 10px;
+    left: 300px;
+}
+
+.bigbob3 {
+    position: absolute;
+    top: 139px;
+    left: 168px;
+}
+
+.hhhh1 p {
+    font-family: Proxima Nova;
+    font-weight: 400;
+    font-size: 18.25px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+    width: 420px;
+    margin-top: 20px;
+}
+
+.hhhh1 button {
+    margin-top: 40px;
+    width: 200px;
+    height: 50px;
+    color: white;
+    font-family: Proxima Nova;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    background-color: #798AC9;
+    border: none;
+}
+<!--серидина-->
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+}
+.potygno{
+   top: -200px;
+   position: absolute;
+}
+.hhhh2 {
+    max-width: 1500px;
+    max-height: 996px;
+    color: white;
+    padding: 80px 0;
+    position: relative;
+    min-height: 500px;
+}
+
+.container-reviews {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.reviews-content {
+    flex: 1;
+    z-index: 2;
+}
+
+.reviews-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.reviews-content h1 span {
+    color: #210933; 
+}
+
+.reviews-content p {
+    max-width: 400px;
+    font-size: 16px;
+
+}
+
+footer{
+    margin-top: 130px;
+    padding-top: 200px;
+    
+}
+
+.bob2{
+    width: 1101px;
+height: 182px;
+border-radius: 10px;
+background-color: #FFFFFF;
+position: absolute;
+left: 180px;
+top: 2100px;
+
+}
+
+.bob2 h1{
+    font-family: Proxima Nova;
+font-weight: 800;
+font-size: 40px;
+line-height: 129%;
+letter-spacing: 4%;
+color: #5C515C;
+position: relative;
+top: 62px;
+left: 150px;
+}
+
+.bob2 button{
+    width: 200px;
+height: 50px;
+border-radius: 4px;
+background-color: #FFBC51;
+font-family: Proxima Nova;
+font-weight: 700;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+border: none;
+color: white;
+position: relative;
+top: 12px;
+left: 800px;
+}
+
+
+.reviews-visual {
+    flex: 1;
+    position: relative;
+    height: 400px;
+}
+
+
+.main-user {
+    text-align: center;
+    max-width: 300px;
+    margin: 0 auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+
+.user-photo img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.user-name {
+    font-size: 18px;
+    margin: 10px 0 5px;
+    color: #ffcc00; 
+}
+
+.user-role {
+    font-size: 14px;
+}
+<!--footer-->
+footer{
+    background-color:  #5C0E62;
+    color: rgb(255, 255, 255);
+    padding: 80px ;
+    width: 500pxpx;
+    height: 600px;
+}
+.box1{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding:  20px;
+}
+.box2{
+   width: 150px;
+    display: block;
+}
+.Logo{
+    display: flex;
+    gap: 20px;
+}
+.icons{
+    margin-bottom: 20px;
+
+}
+.icons a{
+    color:#210933;
+    margin-right: 15px;
+    font-size: 60px;
+
+}
+.copy{
+    font-size: 14px;
+    color: #857885;
+}
+.links{
+    display: flex;
+    gap: 70px;
+}
+.column h3{
+    font-size: 18px;
+    margin-bottom: 30px;
+    padding: 10px;
+    margin: 10px;
+    color: #FFFFFF;
+}
+.column ul{
+     list-style: none;
+    padding: 10px;
+    margin: 10px;
+ 
+}
+.column ul li{
+    margin-bottom: 12px;
+    color: #857885;
+    cursor: pointer;
+
+}
+.column ul li:hover{
+    color: #ffffff;
+}
